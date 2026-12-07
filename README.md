@@ -2,9 +2,9 @@
 
 Libro scolastico di **Storia della Magia**, autore fittizio **Theobald Ainsworth**, per Hogwarts nell’ambientazione 1890.
 
-110 pagine A4 sfogliabili, nello stile della collana Ars Potium / Ars Incantationum. Sette annualità, ciascuna con due lezioni a settimana per due settimane: **28 incontri** complessivi.
+117 pagine A4 sfogliabili, nello stile della collana Ars Potium / Ars Incantationum. Sette annualità, ciascuna con due lezioni a settimana per due settimane: **28 incontri** complessivi.
 
-Ogni incontro comprende tre pagine: spiegazione storica, nozioni centrali e confronto in aula con domanda e risposta ragionata. Sono incluse cronologia, lessico e nota sulle fonti.
+Ogni settimana apre con una lezione di teoria e prosegue con una lezione di applicazione storica. Ogni incontro comprende tre pagine: spiegazione, approfondimento con nozioni centrali e scheda per l’aula. Le attività di applicazione usano casi guidati che distinguono fonti, interpretazioni e ipotesi. Sono incluse sette tavole illustrate, la cronologia, il lessico e la nota sulle fonti.
 
 ## Programma
 
@@ -30,11 +30,11 @@ Gli esercizi documentali del 1732 e del 1874 sono esplicitamente immaginari e no
 
 ## Modifica e rigenerazione
 
-- `content.json`: spiegazioni, nozioni, attività e ripasso delle 28 lezioni.
-- `build-book.py`: genera le 110 pagine SVG, i dati del lettore e l’indice incorporato in `index.html`.
+- `content.json`: spiegazioni, approfondimenti, nozioni, casi guidati e ripasso delle 28 lezioni.
+- `build-book.py`: rigenera i materiali didattici dell’edizione illustrata e aggiorna i dati del lettore incorporati in `index.html` e in `book-data.json`.
 - `pages/`: pagine A4 statiche, già pronte per la pubblicazione.
 - `reader.js`, `single-page-turn.js`, `reader-refinements.js`: lettore con una/due pagine, ricerca, ingrandimento e segnalibri locali.
 
-Per ricostruire: Python 3 con `reportlab`, poi `python3 build-book.py`. La consultazione non richiede dipendenze o compilazione: GitHub Pages può pubblicare la cartella principale del ramo `main`.
+Per aggiornare le lezioni, eseguire `python3 build-book.py` con `reportlab` installato. La consultazione non richiede dipendenze o compilazione: GitHub Pages può pubblicare la cartella principale del ramo `main`.
 
 Creato per NightFall da Razor. Progetto amatoriale non ufficiale.

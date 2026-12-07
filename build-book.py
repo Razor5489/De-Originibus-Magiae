@@ -1,5 +1,6 @@
 """Build De Originibus Magiae from the editable course in content.json."""
-import json, re, math, subprocess
+import json, re, math, subprocess, sys
+from hashlib import sha256
 from pathlib import Path
 from xml.sax.saxutils import escape
 from reportlab.pdfbase.pdfmetrics import stringWidth
@@ -9,7 +10,7 @@ DATA=json.loads((ROOT/'content.json').read_text())
 OUT=ROOT/'pages';OUT.mkdir(exist_ok=True)
 ROMAN=['I','II','III','IV','V','VI','VII'];PAGES=[];CHAPTERS=[];SECTIONS=[]
 BOOK_TITLE='DE ORIGINIBUS MAGIAE'
-INK='#293342';GOLD='#ac9258';MUTED='#8e8a76';PAPER='#f8f4e8';GREEN='#243b56'
+INK='#293342';GOLD='#ac9258';MUTED='#8e8a76';PAPER='#f2e6c6';GREEN='#243b56'
 
 def text(x,y,s,size=12,fill=INK,weight='',anchor='',italic=False):
     return f'<text x="{x}" y="{y}" font-family="Georgia, Times New Roman, serif" font-size="{size}" fill="{fill}"'+(f' font-weight="{weight}"' if weight else '')+(f' text-anchor="{anchor}"' if anchor else '')+(' font-style="italic"' if italic else '')+'>'+escape(str(s))+'</text>'
@@ -28,7 +29,7 @@ def lines(s,size=12,width=479,bold=False):
 class Leaf:
     def __init__(self,section,title,subtitle='',kind='theory'):
         self.section=section;self.title=title;self.subtitle=subtitle;self.kind=kind;self.parts=[];self.plain=[section,title];self.y=109
-        self.parts.append('<rect width="595" height="842" fill="'+PAPER+'"/><rect width="595" height="842" fill="url(#paper)" opacity=".17"/>')
+        self.parts.append('<rect width="595" height="842" fill="'+PAPER+'"/>')
         self.parts += [text(52,38,'DE ORIGINIBUS MAGIAE',7,MUTED),text(543,38,section.upper(),7,MUTED,anchor='end'),'<path d="M52 48H543" stroke="'+GOLD+'" stroke-width=".7"/>']
         for line in lines(title,26,480,True):self.parts.append(text(52,self.y,line,26,GREEN,'bold'));self.y+=31
         self.y+=1
@@ -44,7 +45,7 @@ class Leaf:
         self.y+=4
     def box(self,label,s):
         ls=lines(s,11,449);height=39+len(ls)*16
-        self.parts.append(f'<rect x="52" y="{self.y-12}" width="491" height="{height}" fill="#eee9d8"/><path d="M52 {self.y-12}v{height}" stroke="{GOLD}" stroke-width="1.5"/>')
+        self.parts.append(f'<rect x="52" y="{self.y-12}" width="491" height="{height}" fill="{PAPER}"/><path d="M52 {self.y-12}v{height}" stroke="{GOLD}" stroke-width="1.5"/>')
         self.parts.append(text(66,self.y+3,label.upper(),8,GREEN,'bold'));self.y+=24
         for line in ls:self.parts.append(text(66,self.y,line,11));self.y+=16
         self.y+=22;self.plain.extend([label,s])
@@ -85,6 +86,123 @@ def cover(back=False):
     body+=text(297.5,790,'MDCCCXC',11,GOLD,anchor='middle')
     name=f'page-{len(PAGES)+1:02}.svg';(OUT/name).write_text(svg(body))
     PAGES.append(dict(image='pages/'+name,text=BOOK_TITLE+'\nTheobald Ainsworth\nHogwarts · 1890\nCronache, istituzioni e memoria',title='Quarta di copertina' if back else 'Copertina',folio='Quarta di copertina' if back else 'Copertina',kind='cover'))
+
+def update_lessons():
+    """Regenerate the teaching pages within the illustrated edition."""
+    index = ROOT/'index.html'
+    html = index.read_text()
+    pattern = r'(<script id="book-data" type="application/json">)(.*?)(</script>)'
+    match = re.search(pattern, html, re.S)
+    if not match:
+        raise ValueError('Indice incorporato assente in index.html')
+    edition = json.loads(match[2])
+    chapters = {chapter['title']: chapter['page']-1 for chapter in edition['chapters']}
+    updates = {}
+
+    def stage(position, leaf, title=None):
+        page = edition['pages'][position]
+        artwork = leaf.finish(page['folio'])
+        version = sha256(artwork.encode()).hexdigest()[:12]
+        filename = page['image'].split('?')[0]
+        updates[ROOT/filename] = artwork
+        page.update(image=f'{filename}?v={version}', title=title or leaf.title,
+                    text=BOOK_TITLE+'\n'+'\n'.join(leaf.plain))
+
+    p = Leaf('Praefatio', 'Il passato e le sue domande', 'Prefazione di Theobald Ainsworth')
+    p.paragraph('Il passato custodisce le decisioni di persone che ignoravano il seguito degli avvenimenti. Studiare le origini di Hogwarts, la Segretezza o la nascita del Ministero significa capire quali problemi quelle persone riconobbero e quali mezzi ebbero per affrontarli.')
+    p.paragraph('Il volume accompagna sette annualità. Ogni settimana si apre con una lezione di teoria e prosegue con una lezione di applicazione storica. Le quattro lezioni di ciascun anno si distribuiscono su due settimane.')
+    p.heading('Dalla spiegazione alla prova documentale')
+    p.paragraph('Nella prima lezione si ricostruiscono fatti, cause e concetti. Nella seconda il docente introduce il nuovo argomento e guida la classe nel confronto tra testimonianze, registri e casi di studio. Gli esempi dichiarati immaginari servono a esercitare il metodo.')
+    p.box('L’orizzonte del volume', 'Hogwarts, anno 1890. Le vicende recenti restano aperte quando le fonti lasciano domande senza risposta.')
+    p.paragraph('Theobald Ainsworth', 13, GREEN, True)
+    stage(chapters['Prefazione'], p)
+
+    p = Leaf('Cursus Septem Annorum','Il percorso delle due settimane','Quattro incontri · Teoria e applicazione storica')
+    p.heading('Settimana I')
+    p.paragraph('La lezione 1 introduce il tema e ne chiarisce il contesto. La lezione 2 sviluppa il tema attraverso un caso guidato e mette alla prova le nozioni della settimana.')
+    p.heading('Settimana II')
+    p.paragraph('La lezione 3 introduce il secondo nucleo teorico. La lezione 4 applica il metodo a un altro caso e collega i risultati all’intera annualità.')
+    p.box('Una lezione di quindici minuti', 'Teoria: 2 minuti di apertura, 8 di spiegazione, 3 di confronto e 2 di ripasso. Applicazione: 3 minuti di richiamo, 8 di esercizio sulle fonti e 4 di restituzione.')
+    p.heading('Tre pagine per ogni incontro')
+    p.paragraph('La spiegazione presenta il quadro storico. L’approfondimento sviluppa il ragionamento e fissa le nozioni. La scheda per l’aula propone il confronto o l’esercizio e una domanda finale.')
+    stage(chapters['Il percorso delle due settimane'], p)
+
+    for year, annual in enumerate(DATA['years'], 1):
+        roman = ROMAN[year-1]
+        lessons = [lesson for lesson in DATA['lessons'] if lesson['year'] == year]
+        p = Leaf(f'Anno {roman}', 'Il programma dell’anno', 'Due settimane · Quattro lezioni')
+        for lesson in lessons:
+            meeting = lesson['meeting']
+            phase = 'Applicazione' if meeting % 2 == 0 else 'Teoria'
+            if phase == 'Teoria':
+                p.heading('Settimana '+ROMAN[lesson['week']-1])
+            position = chapters[f"{roman}.{meeting} · {lesson['title']}"]
+            p.row(f"{meeting} · {phase} · {lesson['title']}", edition['pages'][position]['folio'])
+            p.paragraph(lesson['subtitle'], 10, MUTED, True, 15)
+        p.box('Traguardo', annual['goal'])
+        p.paragraph('Ogni incontro comprende spiegazione, approfondimento e lavoro in aula.', 11)
+        program = next(i for i, page in enumerate(edition['pages'])
+                       if page['title'] == 'Il programma dell’anno'
+                       and page['text'].splitlines()[1] == f'Anno {roman}')
+        stage(program, p)
+
+        for lesson in lessons:
+            meeting = lesson['meeting']
+            title = lesson['title']
+            position = chapters[f'{roman}.{meeting} · {title}']
+            workshop = lesson.get('workshop')
+            phase = 'Applicazione' if workshop else 'Teoria'
+            week = ROMAN[lesson['week']-1]
+            section = f'Anno {roman} · Settimana {week} · {phase}'
+            p = Leaf(section, title, lesson['subtitle'])
+            p.parts.insert(3, text(52, 72, f'LECTIO {meeting} · {phase.upper()}', 8, GOLD))
+            for paragraph in lesson['theory']:
+                p.paragraph(paragraph, leading=17)
+            p.heading(lesson['explanation']['heading'])
+            for paragraph in lesson['explanation']['paragraphs']:
+                p.paragraph(paragraph, leading=17)
+            p.paragraph('Riferimento: '+lesson['source'], 8.5, MUTED, leading=12)
+            stage(position, p)
+
+            p = Leaf(section, 'L’approfondimento storico', title)
+            p.heading(lesson['analysis']['heading'])
+            p.paragraph(lesson['analysis']['paragraph'])
+            p.heading('Le nozioni da ricordare')
+            for label, body in lesson['notions']:
+                p.heading(label)
+                p.paragraph(body, 11.5, leading=16)
+            p.box('Domanda da discutere', lesson['opening'])
+            stage(position+1, p, title+' · Approfondimento e nozioni')
+
+            heading = 'Il laboratorio storico' if workshop else 'Il confronto in aula'
+            p = Leaf(section, heading, title)
+            if workshop:
+                p.box('Il caso di studio', workshop['case'])
+                steps = workshop['steps']
+            else:
+                p.box('Apertura', lesson['opening'])
+                steps = lesson['steps']
+            for number, step in enumerate(steps, 1):
+                p.paragraph(f'{number}. {step}', 11.5, leading=17)
+            p.heading('Domanda di ripasso')
+            p.paragraph(lesson['question'], 11.5, leading=17)
+            p.heading('Risposta ragionata')
+            p.paragraph(lesson['answer'], 11, leading=16)
+            if meeting == 4:
+                p.paragraph('Concluso il ciclo di due settimane.', 9, GOLD)
+            stage(position+2, p, title+' · '+heading)
+
+    for path, artwork in updates.items():
+        path.write_text(artwork)
+    embedded = json.dumps(edition, ensure_ascii=False).replace('</', '<\\/')
+    index.write_text(html[:match.start(2)]+embedded+html[match.end(2):])
+    (ROOT/'book-data.json').write_text(json.dumps(edition, ensure_ascii=False, indent=2)+'\n')
+    print(f'{len(edition["pages"])} pagine nel volume, {len(updates)} pagine didattiche rigenerate.')
+
+
+if '--legacy' not in sys.argv:
+    update_lessons()
+    sys.exit()
 
 cover();CHAPTERS.append(dict(title='Copertina',page=1))
 p=Leaf('Praefatio','Il passato e le sue domande','Prefazione di Theobald Ainsworth')

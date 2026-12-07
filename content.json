@@ -66,7 +66,18 @@
       ],
       "question": "Conoscere una qualità ricordata dalla tradizione permette di ricostruire tutta la persona?",
       "answer": "No. Una qualità sintetizza un’eredità educativa; una biografia richiede testimonianze e contesto. Non tutti i giudizi sul carattere hanno lo stesso valore dei fatti documentati.",
-      "source": "Programma, lezione 1; Manuale, III anno, Hogwarts."
+      "source": "Programma, lezione 1; Manuale, III anno, Hogwarts.",
+      "explanation": {
+        "heading": "Il progetto delle quattro Case",
+        "paragraphs": [
+          "La fondazione riunì quattro concezioni dell'educazione: Godric privilegiava il coraggio di agire, Priscilla il valore dello studio, Edvige la costanza e la lealtà, Salazar l'ambizione e l'astuzia. Questi orientamenti potevano integrarsi nel lavoro comune. Il dissenso sull'ammissione dei nati Babbani, particolarmente forte fra Grifondoro e Serpeverde, dimostrò invece che un accordo sulla necessità di una scuola non implicava un accordo su chi dovesse frequentarla.",
+          "L'eredità dei Fondatori appartiene alla storia dell'intero castello. L'uscita di Salazar non dimostra che tutti gli studenti della sua Casa condividessero le sue posizioni: la continuità di un'istituzione va distinta dalle opinioni del suo fondatore."
+        ]
+      },
+      "analysis": {
+        "heading": "Dalla fondazione alla vita della scuola",
+        "paragraph": "Scegliere una sede comune rese possibile ritrovare insegnanti e allievi anno dopo anno. È questa continuità a distinguere la scuola da un accordo occasionale fra quattro persone. Anche il conflitto sull’ammissione ha un significato istituzionale: decidere chi può entrare significa decidere chi avrà accesso all’insegnamento comune. La storia delle Case prosegue oltre le intenzioni dei Fondatori."
+      }
     },
     {
       "year": 1,
@@ -101,7 +112,25 @@
       ],
       "question": "Perché l’assenza del Ministero non dimostra che ciascuno potesse fare qualsiasi cosa?",
       "answer": "Perché consuetudini, accordi e autorità locali potevano già regolare i rapporti. Il problema è ricostruire chi riconoscesse quelle regole e con quali strumenti fossero applicate.",
-      "source": "Programma, lezione 2."
+      "source": "Programma, lezione 2.",
+      "explanation": {
+        "heading": "Dalla consuetudine all'accordo scritto",
+        "paragraphs": [
+          "Il Patto di Caer Daran (382) testimonia il riconoscimento di obblighi fra comunità. Le Tavole di Morcant (417) rappresentano invece il tentativo di conservare conoscenze e consuetudini per iscritto. La Contesa dei Sette Pozzi (463–474) mostra il limite della cooperazione: comunità capaci di stringere accordi potevano scontrarsi quando i loro interessi diventavano incompatibili. Non si trattava ancora di una legislazione ministeriale uniforme.",
+          "Un patto disciplina i rapporti fra chi lo riconosce; una tavola scritta ne rende più stabile la memoria. La fondazione di Hogwarts, secoli dopo, appartiene a un processo più ampio di organizzazione e trasmissione del sapere."
+        ]
+      },
+      "analysis": {
+        "heading": "Perché un accordo ha bisogno di regole",
+        "paragraph": "Un patto può riconoscere a più comunità l’accesso alla stessa risorsa. La difficoltà emerge quando occorre stabilire i turni, riconoscere chi può testimoniare una violazione e decidere come rimediare. Le Tavole di Morcant illustrano una funzione diversa: fissare per iscritto un testo rende possibile richiamarlo in seguito, anche quando chi lo ha redatto non è più presente."
+      },
+      "workshop": {
+        "case": "Tre comunità immaginarie usano la stessa sorgente. Due propongono turni uguali. La terza dipende dalla sorgente anche nei mesi in cui gli altri pozzi sono asciutti.",
+        "steps": [
+          "Proporre una clausola che tenga conto del diverso bisogno e dire chi la farà rispettare.",
+          "Indicare che cosa andrebbe scritto per evitare una disputa futura. Collegare le due decisioni al Patto di Caer Daran e alle Tavole di Morcant."
+        ]
+      }
     },
     {
       "year": 1,
@@ -136,7 +165,18 @@
       ],
       "question": "Perché non possiamo ricavare una formula precisa da qualsiasi simbolo antico?",
       "answer": "Perché forma grafica, significato e uso non sono equivalenti. Senza un contesto o riscontri aggiuntivi, attribuire una formula sarebbe una congettura.",
-      "source": "Manuale, I anno, origini, preistoria, Mesopotamia ed Egizi; rielaborazione critica."
+      "source": "Manuale, I anno, origini, preistoria, Mesopotamia ed Egizi; rielaborazione critica.",
+      "explanation": {
+        "heading": "Riti, reperti e prime scritture",
+        "paragraphs": [
+          "Nell'età della pietra il manuale richiama danze rituali, statuette votive e rappresentazioni propiziatorie. Si tratta di materiali attraverso i quali possiamo studiare il rapporto fra il bisogno di protezione, la caccia e le credenze delle comunità. Le deboli tracce magiche che il manuale associa ad alcuni reperti non consentono di ricostruire con sicurezza formule o procedure precise. Anche le ipotesi sull'origine spontanea della magia richiedono riscontri.",
+          "In Mesopotamia ed Egitto la scrittura rese possibile tramandare formule, osservazioni e riti oltre la memoria del singolo. Occorre tuttavia distinguere la testimonianza di una pratica dalla certezza che essa abbia ottenuto l'effetto sperato."
+        ]
+      },
+      "analysis": {
+        "heading": "Il contesto dà significato al reperto",
+        "paragraph": "Il luogo del ritrovamento conta quanto la forma. Una statuetta isolata può suggerire più usi. Se oggetti simili ricorrono nello stesso punto di più sepolture, la ripetizione sostiene un legame con quelle pratiche funerarie. Per attribuirle un effetto magico servirebbe una prova ulteriore, per esempio una testimonianza che ne spieghi l’uso e possa essere confrontata con i ritrovamenti."
+      }
     },
     {
       "year": 1,
@@ -171,7 +211,25 @@
       ],
       "question": "Una scuola rende subito identica la preparazione di tutti gli studenti?",
       "answer": "No. Crea una struttura comune, ma restano differenze di accesso, insegnamento e comprensione. Le successive riforme educative nasceranno anche da questi problemi.",
-      "source": "Programma, lezioni 1–2; Manuale, II anno, civiltà mediterranee e Celti."
+      "source": "Programma, lezioni 1–2; Manuale, II anno, civiltà mediterranee e Celti.",
+      "explanation": {
+        "heading": "Maestri, testi e tradizioni",
+        "paragraphs": [
+          "Nelle tradizioni celtiche i druidi sono richiamati come figure di custodia e trasmissione del sapere. Il manuale presenta inoltre l'Etrusca Disciplina, raccolta di rituali divinatori, come esempio di conoscenze organizzate per iscritto. Auguri, aruspici e interpreti dei fulmini rappresentavano ruoli differenti all'interno di quella tradizione. Questi esempi mostrano che la trasmissione poteva essere affidata a specialisti e non a un'unica scuola.",
+          "La memoria orale favorisce il rapporto diretto fra maestro e allievo; il testo permette confronti fra generazioni. Hogwarts riunisce insegnamento, consultazione dei materiali e continuità del percorso, senza che ciò renda superflue tutte le tradizioni precedenti."
+        ]
+      },
+      "analysis": {
+        "heading": "Quando la copia cambia il sapere",
+        "paragraph": "Un testo permette di conservare un insegnamento anche quando il maestro è lontano. Una dimostrazione orale consente invece all’allievo di chiedere il significato di un gesto o di una parola. Se due copie presentano istruzioni diverse, cercare la più antica è un primo passo. Occorre anche capire se le copie derivino dalla stessa pergamena o da tradizioni indipendenti."
+      },
+      "workshop": {
+        "case": "Un allievo immaginario possiede una copia abbreviata degli appunti di famiglia. Un secondo ricorda la spiegazione orale del maestro. Le due versioni concordano sullo scopo e divergono su un passaggio.",
+        "steps": [
+          "Indicare che cosa può chiarire ciascun testimone. Proporre un riscontro prima di scegliere una versione.",
+          "Spiegare come un archivio scolastico e la presenza di un docente aiuterebbero a conservare e spiegare entrambe le versioni."
+        ]
+      }
     },
     {
       "year": 2,
@@ -206,7 +264,18 @@
       ],
       "question": "La fama rende tutte le imprese attribuite a un personaggio ugualmente attendibili?",
       "answer": "No. La fama spiega la circolazione dei racconti; ogni impresa richiede una valutazione delle testimonianze che la sostengono.",
-      "source": "Programma, lezione 3; Manuale, IV anno, Merlino e Morgana."
+      "source": "Programma, lezione 3; Manuale, IV anno, Merlino e Morgana.",
+      "explanation": {
+        "heading": "Merlino nella tradizione britannica",
+        "paragraphs": [
+          "La figura di Merlino si incontra in racconti legati alla corte di sovrani e alle vicende dei cavalieri, oltre che nella memoria scolastica di Serpeverde. Non tutti i racconti hanno lo stesso valore documentario. Una testimonianza vicina agli eventi e una rielaborazione letteraria molto successiva rispondono a domande diverse: la prima può offrire informazioni biografiche, la seconda mostra come un'epoca interpretava la figura del mago.",
+          "Nel ricostruire la sua biografia conviene distinguere l'esistenza del personaggio, l'attribuzione di un'impresa e il significato morale assegnato alla vicenda. La fama di Merlino non permette di stabilire automaticamente la data o la natura di ogni suo incantesimo."
+        ]
+      },
+      "analysis": {
+        "heading": "Come si costruisce una biografia",
+        "paragraph": "La stessa affermazione cambia valore secondo la fonte che la sostiene. Un elenco scolastico, se databile e verificato, potrebbe documentare l’appartenenza a una Casa. Un racconto cavalleresco tramandato più tardi aiuterebbe a capire il prestigio attribuito a Merlino. La domanda da porre è quale aspetto della sua vita ciascun documento sarebbe in grado di attestare."
+      }
     },
     {
       "year": 2,
@@ -241,7 +310,25 @@
       ],
       "question": "Due giudizi opposti dimostrano necessariamente due avvenimenti diversi?",
       "answer": "No. Possono essere interpretazioni differenti dello stesso gesto. Prima di scegliere un giudizio bisogna ricostruire le informazioni disponibili.",
-      "source": "Programma, lezione 3; Manuale, II e IV anno; confronto didattico originale."
+      "source": "Programma, lezione 3; Manuale, II e IV anno; confronto didattico originale.",
+      "explanation": {
+        "heading": "Morgana e i modelli del racconto",
+        "paragraphs": [
+          "La contrapposizione fra Merlino e Morgana appartiene a tradizioni che spesso organizzano i protagonisti secondo il ruolo dell'eroe e dell'avversario. Un confronto utile è quello con Circe, ricordata nell'Odissea per la trasformazione dei compagni di Ulisse. Il testo letterario testimonia la fortuna di un'immagine della magia, ma non basta a dimostrare la procedura di una trasformazione né la biografia di chi l'avrebbe compiuta.",
+          "La reputazione si costruisce attraverso la selezione degli episodi. Definire un personaggio potente, temibile o saggio significa riportare un giudizio: per trasformarlo in ricostruzione storica occorrono testimonianze specifiche."
+        ]
+      },
+      "analysis": {
+        "heading": "L’azione comune e il giudizio dell’autore",
+        "paragraph": "Due narratori possono concordare su un’azione e assegnarle intenzioni opposte. Prima di scegliere quale versione sia più credibile, isolate la frase che descrive il gesto. Confrontate poi i verbi e gli aggettivi con cui ogni autore lo giudica. Nel caso di Morgana, questo metodo aiuta a capire come si forma una reputazione e quali domande restano aperte sulla sua storia."
+      },
+      "workshop": {
+        "case": "In una scena immaginaria, due cronisti concordano che una consigliera lasciò il consiglio prima del voto. Il primo parla di prudenza. Il secondo chiama il gesto diserzione.",
+        "steps": [
+          "Scrivere l’unica affermazione condivisa. Contrassegnare le parole che attribuiscono un’intenzione.",
+          "Indicare quale testimonianza aiuterebbe a chiarire il motivo della partenza e applicare lo stesso criterio ai racconti su Merlino e Morgana."
+        ]
+      }
     },
     {
       "year": 2,
@@ -276,7 +363,18 @@
       ],
       "question": "Se un dettaglio cambia, possiamo concludere subito che qualcuno abbia mentito?",
       "answer": "No. Occorre distinguere omissione, memoria, incomprensione e alterazione deliberata. Il cambiamento non ne dimostra da solo la causa.",
-      "source": "Programma, lezione 4."
+      "source": "Programma, lezione 4.",
+      "explanation": {
+        "heading": "Le trasformazioni della memoria",
+        "paragraphs": [
+          "Il passaggio da un testimone a un narratore successivo comporta spesso una selezione: i dettagli ritenuti importanti vengono conservati, altri omessi, altri ancora reinterpretati. Quando un racconto entra nella memoria familiare o collettiva, può assumere una forma più stabile e tuttavia differente dalla testimonianza iniziale. La diffusione di una versione non prova che essa sia la più antica.",
+          "Un confronto storico distingue il nucleo condiviso dalle varianti, osserva quando queste compaiono e verifica se le fonti siano indipendenti. Anche quando non è possibile recuperare il primo racconto, le sue trasformazioni spiegano quali valori una comunità abbia voluto tramandare."
+        ]
+      },
+      "analysis": {
+        "heading": "Quando due racconti dipendono dalla stessa voce",
+        "paragraph": "Immaginate che due cronache ripetano un dettaglio insolito con le stesse parole. La somiglianza può suggerire che una dipenda dall’altra o che entrambe abbiano usato lo stesso racconto. Cercate la prima attestazione databile e confrontate i particolari che cambiano fra le versioni. Anche ciò che compare tardi ha valore, perché mostra come la memoria è stata trasformata."
+      }
     },
     {
       "year": 2,
@@ -311,7 +409,25 @@
       ],
       "question": "Una leggenda può essere utile allo storico anche se l’episodio non è dimostrato?",
       "answer": "Sì. Può documentare valori, aspettative e scelte della comunità che la conserva. Questo non prova automaticamente l’episodio narrato.",
-      "source": "Programma, lezioni 3–4; sintesi didattica."
+      "source": "Programma, lezioni 3–4; sintesi didattica.",
+      "explanation": {
+        "heading": "La memoria nello spazio pubblico",
+        "paragraphs": [
+          "La posizione di un monumento, la sua iscrizione e il momento in cui fu realizzato sono informazioni storiche differenti dall'avvenimento che esso celebra. Una dedica può essere esaminata per identificare chi promosse la commemorazione, a quali destinatari fosse rivolta e quali virtù esaltasse. Se una statua fu eretta molto dopo l'evento, testimonia direttamente la memoria di quel periodo successivo.",
+          "Lo stesso criterio si applica ai nomi di aule e istituzioni scolastiche. Una celebrazione dei Fondatori testimonia l'importanza della loro eredità, ma non consente da sola di ricostruire tutti i particolari della fondazione di Hogwarts."
+        ]
+      },
+      "analysis": {
+        "heading": "Il monumento e il suo committente",
+        "paragraph": "Chi commissiona un monumento sceglie quali parole rendere pubbliche e a chi attribuire il merito. Data, posizione e committente aiutano a situare la celebrazione. Una targa di un secolo dopo l’episodio può documentare con precisione come veniva ricordato allora. Un registro contemporaneo all’episodio sarebbe più adatto a verificare chi vi prese parte."
+      },
+      "workshop": {
+        "case": "Una targa immaginaria scolpita nel 1840 celebra un’allieva che avrebbe salvato una biblioteca due secoli prima. Un inventario dell’epoca registra libri danneggiati, senza indicarne la causa.",
+        "steps": [
+          "Formulare una certezza sulla commemorazione e una sull’inventario. Dire che cosa resta aperto sull’allieva.",
+          "Indicare un documento contemporaneo all’episodio che potrebbe collegare i libri danneggiati all’impresa raccontata."
+        ]
+      }
     },
     {
       "year": 3,
@@ -346,7 +462,18 @@
       ],
       "question": "Un episodio di conflitto dimostra che ogni rapporto fosse ostile?",
       "answer": "No. Documenta quel conflitto. Per descrivere un’intera epoca servono confronti tra luoghi, gruppi e testimonianze.",
-      "source": "Programma, lezione 5; Manuale, I e III anno, rapporti e Medioevo."
+      "source": "Programma, lezione 5; Manuale, I e III anno, rapporti e Medioevo.",
+      "explanation": {
+        "heading": "Rapporti di convivenza",
+        "paragraphs": [
+          "Prima della separazione istituzionale, maghi e Babbani condividevano in alcune regioni territori, commerci e talvolta abitazioni. I contatti non erano necessariamente uguali: un guaritore, un artigiano o una famiglia potevano essere conosciuti per il proprio mestiere senza che ogni vicino comprendesse la natura della loro magia. Aiuto reciproco e timore potevano quindi coesistere.",
+          "Per interpretare questi rapporti occorre distinguere l'esperienza locale dalle decisioni di autorità più ampie. Il successivo Statuto del 1692 trasformò il quadro della convivenza; non dimostra che prima di allora ogni comunità magica avesse vissuto allo stesso modo."
+        ]
+      },
+      "analysis": {
+        "heading": "Dalla singola testimonianza al quadro generale",
+        "paragraph": "Documenti diversi possono rendere visibili esperienze diverse dello stesso luogo. Un registro di scambi segue rapporti ripetuti. Una denuncia viene scritta proprio perché qualcuno considera un episodio eccezionale o grave. Mettere le due fonti a confronto aiuta a riconoscere quando una relazione commerciale poté convivere con l’ostilità e quando, invece, cambiò nel tempo."
+      }
     },
     {
       "year": 3,
@@ -381,7 +508,25 @@
       ],
       "question": "Il fatto che un’accusa sia conservata in un archivio ne prova la verità?",
       "answer": "No. Prova che è stata registrata. Contenuto, provenienza e condizioni di produzione devono essere esaminati.",
-      "source": "Programma, lezione 5; Manuale, III–IV anno, processi e Salem."
+      "source": "Programma, lezione 5; Manuale, III–IV anno, processi e Salem.",
+      "explanation": {
+        "heading": "Paura, processi e testimonianze",
+        "paragraphs": [
+          "Le persecuzioni crebbero anche attraverso il timore verso ciò che non poteva essere spiegato, le tensioni religiose e le accuse di stregoneria. Nel caso di Salem, richiamato dal manuale, la documentazione dei processi permette di osservare il ruolo delle denunce e delle testimonianze. Non è lecito identificare automaticamente tutti gli accusati come maghi né assumere che ogni testimonianza fosse spontanea o accurata.",
+          "Un verbale attesta che una dichiarazione fu registrata, non che il fatto dichiarato avvenne. La distinzione fra accusa, prova e verdetto è essenziale per comprendere sia le persecuzioni sia il successivo sviluppo della giustizia magica."
+        ]
+      },
+      "analysis": {
+        "heading": "Come si forma un’accusa",
+        "paragraph": "Un’accusa può circolare prima di essere trascritta. Quando più persone ripetono lo stesso sospetto, bisogna capire che cosa ciascuna abbia visto direttamente. Un verbale permette di risalire al momento in cui fu registrata una dichiarazione. Per valutarne il contenuto occorre ricostruire la distanza dai fatti, la provenienza delle notizie e le condizioni del racconto."
+      },
+      "workshop": {
+        "case": "In due resoconti immaginari si legge che il raccolto andò perso. Uno accusa una vicina sulla base di voci. L’altro riferisce di aver visto acqua nei campi dopo un temporale.",
+        "steps": [
+          "Separare il fatto condiviso, l’osservazione diretta e l’accusa riferita.",
+          "Formulare una domanda di verifica e indicare quale elemento servirebbe per stabilire se l’acqua causò il danno."
+        ]
+      }
     },
     {
       "year": 3,
@@ -416,7 +561,18 @@
       ],
       "question": "Perché approvare lo Statuto non equivale a creare subito il Ministero?",
       "answer": "Perché norma e organizzazione del governo sono processi distinti. Servono strutture, competenze e procedure per applicare una responsabilità comune.",
-      "source": "Programma, lezione 6; Manuale, V anno, Statuto."
+      "source": "Programma, lezione 6; Manuale, V anno, Statuto.",
+      "explanation": {
+        "heading": "Le cause e il prezzo della Segretezza",
+        "paragraphs": [
+          "Alla fine del Seicento, in molte regioni le persecuzioni, le tensioni religiose e gli incidenti magici avevano reso più difficile una convivenza aperta. Lo Statuto Internazionale del 1692 affrontò il problema su scala collettiva: la rivelazione della magia da parte di un singolo poteva compromettere la sicurezza di altri. La Segretezza richiedeva pertanto una responsabilità estesa oltre la famiglia o il villaggio.",
+          "Questa decisione comportava anche rinunce, in particolare per chi viveva a stretto contatto con persone non magiche. L'applicazione della norma e la fondazione del Ministero britannico nel 1708 sono due passaggi successivi e distinti."
+        ]
+      },
+      "analysis": {
+        "heading": "Dalla precauzione locale all’obbligo comune",
+        "paragraph": "Prima della Segretezza, la risposta a un’esposizione poteva dipendere dagli accordi riconosciuti nel luogo. Con lo Statuto, le conseguenze acquistano una dimensione comune: una scelta in una regione può incidere sulla sicurezza di altre. Il cambiamento istituzionale si riconosce in questa responsabilità condivisa. Restava poi da organizzare chi avrebbe ricevuto le segnalazioni e chi sarebbe intervenuto."
+      }
     },
     {
       "year": 3,
@@ -451,7 +607,25 @@
       ],
       "question": "Una regola uguale per tutti produce necessariamente esperienze identiche?",
       "answer": "No. Le condizioni di partenza cambiano il modo in cui le persone ne incontrano benefici, obblighi e difficoltà.",
-      "source": "Programma, lezione 6; applicazione didattica."
+      "source": "Programma, lezione 6; applicazione didattica.",
+      "explanation": {
+        "heading": "Le conseguenze della separazione",
+        "paragraphs": [
+          "Una norma internazionale assume significato concreto quando modifica il comportamento quotidiano. L'uso di un oggetto incantato in uno spazio condiviso, la scelta di un luogo per svolgere un'attività o la gestione di un incidente potevano diventare questioni rilevanti per la sicurezza collettiva. I commerci e le relazioni personali dovevano essere organizzati tenendo conto della nuova separazione.",
+          "La Segretezza non equivale alla scomparsa di ogni contatto. Il suo studio riguarda il modo in cui si conciliano rapporti sociali e protezione dell'esistenza della magia, non la supposizione che tutte le famiglie abbiano interrotto ogni legame precedente."
+        ]
+      },
+      "analysis": {
+        "heading": "Misurare le conseguenze di una norma",
+        "paragraph": "Una norma può imporre lo stesso obbligo a famiglie con abitudini molto diverse. Per capire chi dovette cambiare di più, confrontate contatti, mestieri e luoghi prima e dopo l’adozione. Anche il tipo di documento conta: un ordine descrive ciò che si chiedeva di fare, mentre una lettera o un registro di lavoro può mostrare come la disposizione incise sulle abitudini."
+      },
+      "workshop": {
+        "case": "In un villaggio immaginario, una famiglia lavora ogni giorno con vicini non magici. Un’altra commercia soprattutto con comunità magiche lontane. Entrambe devono adeguarsi alla Segretezza.",
+        "steps": [
+          "Indicare per ciascuna famiglia una consuetudine da rivedere e spiegare perché.",
+          "Proporre due fonti da confrontare per valutare l’effetto reale della disposizione, oltre al testo della norma."
+        ]
+      }
     },
     {
       "year": 4,
@@ -486,7 +660,18 @@
       ],
       "question": "Perché il Ministero del 1708 non deve essere immaginato identico a quello del 1890?",
       "answer": "Perché istituzioni, uffici e diritti continuano a trasformarsi. La fondazione non contiene automaticamente tutti gli sviluppi successivi.",
-      "source": "Programma, lezione 7; cronologia del programma prevalente sul Manuale."
+      "source": "Programma, lezione 7; cronologia del programma prevalente sul Manuale.",
+      "explanation": {
+        "heading": "Dalla Commissione al Concordato",
+        "paragraphs": [
+          "La Commissione Britannica della Segretezza affrontò la necessità di organizzare le nuove disposizioni dopo il 1692. Il censimento amministrativo offriva uno strumento per conoscere meglio la popolazione e coordinare gli interventi. Una difficoltà locale poteva riguardare anche altre comunità, rendendo necessario stabilire responsabilità e competenze riconosciute. La Crisi di Norwich evidenziò le tensioni fra organizzazione centrale e autonomie.",
+          "Il Concordato di Westminster Magico del 1708 sancì la nascita formale del Ministero britannico. La sequenza 1692–1708 mostra come una decisione internazionale possa richiedere anni di riorganizzazione amministrativa prima di tradursi in un'istituzione stabile."
+        ]
+      },
+      "analysis": {
+        "heading": "Tre passaggi della costruzione istituzionale",
+        "paragraph": "Lo Statuto stabilisce il principio comune. La Commissione Britannica della Segretezza rappresenta la necessità di coordinare interventi, mentre il censimento trasforma la conoscenza delle comunità in uno strumento amministrativo. Il Concordato del 1708 dà al governo una forma riconoscibile. Letti insieme, questi passaggi spiegano come si arriva a un’amministrazione stabile a partire da un problema di coordinamento."
+      }
     },
     {
       "year": 4,
@@ -521,7 +706,25 @@
       ],
       "question": "Un’amministrazione in difficoltà dimostra necessariamente che ogni sua norma fosse sbagliata?",
       "answer": "No. Il problema può riguardare norme, strumenti, competenze o applicazione. Occorre individuare quali elementi sostengano ciascuna spiegazione.",
-      "source": "Programma, lezione 7."
+      "source": "Programma, lezione 7.",
+      "explanation": {
+        "heading": "Il problema dell'autorità",
+        "paragraphs": [
+          "A Norwich una comunità rifiutò l'autorità dell'Ufficio Generale nella gestione di alcuni incidenti legati alla Segretezza. Il contrasto durò mesi e terminò con un compromesso. Il significato dell'episodio risiede nel conflitto fra due esigenze: la conoscenza delle condizioni locali e la necessità di coordinare decisioni che potevano riguardare territori più ampi.",
+          "Il compromesso non va interpretato automaticamente come una vittoria completa di una delle parti. Esso mostra che l'applicazione delle norme richiede competenze riconosciute e procedure accettabili. Il contenuto preciso dell'accordo non è attestato nel programma adottato."
+        ]
+      },
+      "analysis": {
+        "heading": "I confini di competenza",
+        "paragraph": "Norwich permette di distinguere chi riceve una notizia, chi può intervenire subito e chi è responsabile della decisione finale. Una comunità conosce bene le circostanze locali. L’Ufficio Generale può valutare conseguenze più ampie. Un compromesso può distribuire questi compiti e chiarire in quale momento la gestione debba passare da un’autorità all’altra."
+      },
+      "workshop": {
+        "case": "In un consiglio immaginario, gli incaricati locali vogliono intervenire appena ricevuta una segnalazione. L’ufficio centrale chiede di avere per primo un resoconto, perché teme conseguenze in altri territori.",
+        "steps": [
+          "Assegnare chi riceve la segnalazione, chi agisce in urgenza e chi controlla la decisione.",
+          "Scrivere un possibile compromesso e spiegare quale informazione servirebbe per sapere se un accordo simile fu raggiunto a Norwich."
+        ]
+      }
     },
     {
       "year": 4,
@@ -556,7 +759,18 @@
       ],
       "question": "Un ordine autentico è necessariamente anche corretto?",
       "answer": "No. L’autenticità riguarda la provenienza; la correttezza richiede di valutare ragioni, competenze e circostanze.",
-      "source": "Programma, lezione 8."
+      "source": "Programma, lezione 8.",
+      "explanation": {
+        "heading": "Le funzioni della giustizia",
+        "paragraphs": [
+          "L'Ufficio di Giustizia Magica rappresenta l'aspetto operativo e amministrativo dell'applicazione delle disposizioni, mentre l'Alta Corte della Comunità affronta il problema del giudizio. Il rapporto fra questi compiti è importante: un intervento può essere necessario senza che la responsabilità definitiva della persona coinvolta sia già stata accertata. Le prove e le dichiarazioni devono essere esaminate prima della conclusione.",
+          "I registri pubblici rendono possibile ricostruire decisioni, responsabilità e motivazioni. La conservazione degli atti consente anche a chi non assistette alla vicenda di esaminarne il procedimento, distinguendo l'esistenza di un provvedimento dalla sua correttezza."
+        ]
+      },
+      "analysis": {
+        "heading": "Che cosa si può ricostruire da un fascicolo",
+        "paragraph": "Un fascicolo può contenere l’accusa iniziale, le deposizioni e il provvedimento conclusivo. Ogni parte risponde a una domanda diversa. Il registro dell’accusa dice quale fatto venne contestato. La motivazione del giudizio indica quali elementi furono considerati attendibili. Se la motivazione manca, si può conoscere la decisione senza riuscire a ricostruire il percorso che la produsse."
+      }
     },
     {
       "year": 4,
@@ -591,7 +805,25 @@
       ],
       "question": "La sicurezza rende automaticamente giustificata qualsiasi limitazione?",
       "answer": "No. Devono essere esaminate ragioni, competenze, estensione e controllo della decisione. Il richiamo a un obiettivo non dimostra l’adeguatezza di ogni mezzo.",
-      "source": "Programma, lezione 8."
+      "source": "Programma, lezione 8.",
+      "explanation": {
+        "heading": "Diritti e responsabilità nel 1752",
+        "paragraphs": [
+          "La Carta della Libertà della Bacchetta si colloca nella storia dei limiti al potere istituzionale. La bacchetta non è soltanto un oggetto personale: è legata all'esercizio di un mestiere, all'apprendimento e alla vita quotidiana. Una misura che ne limiti l'uso o ne disponga la sottrazione può avere conseguenze più ampie del singolo episodio che la motivò.",
+          "Il problema è distinguere un intervento giustificato da una decisione arbitraria. La gravità della situazione, le ragioni dichiarate e la possibilità di verificare il provvedimento sono criteri di riflessione storica, non articoli aggiuntivi attribuiti alla Carta."
+        ]
+      },
+      "analysis": {
+        "heading": "Come si esamina una restrizione",
+        "paragraph": "Due provvedimenti possono richiamare la sicurezza e incidere in modo molto diverso sulla vita di chi li subisce. Durata, motivazione e riesame permettono di valutarne il peso. Questi criteri servono per leggere le conseguenze di una decisione sulla bacchetta e per distinguere il problema politico posto dalla Carta del 1752 dal testo dei singoli provvedimenti."
+      },
+      "workshop": {
+        "case": "Due ordini immaginari prevedono il ritiro della bacchetta. Il primo indica motivo, durata e data del riesame. Il secondo dispone il ritiro senza indicare quanto durerà.",
+        "steps": [
+          "Verificare quale decisione è più facile da controllare e quali elementi vadano registrati in entrambi i casi.",
+          "Indicare quale informazione servirebbe per stabilire se il ritiro sia giustificato, anche quando l’ordine è autentico."
+        ]
+      }
     },
     {
       "year": 5,
@@ -626,7 +858,18 @@
       ],
       "question": "Una riforma che stabilisce basi comuni elimina da sola ogni disuguaglianza?",
       "answer": "No. Riduce una frammentazione del programma, ma risorse, insegnanti e condizioni personali possono continuare a differire.",
-      "source": "Programma, lezione 9."
+      "source": "Programma, lezione 9.",
+      "explanation": {
+        "heading": "Il percorso della riforma",
+        "paragraphs": [
+          "Prima del 1778 i giovani potevano ricevere una preparazione molto differente secondo le risorse della famiglia, la disponibilità dei precettori e l'accesso ai testi. La Petizione dei Precettori portò all'attenzione il problema della mancanza di criteri condivisi. Hawthorne intervenne sull'organizzazione del percorso, distinguendo la formazione iniziale dall'istruzione pratica scolastica.",
+          "L'ingresso a Hogwarts a sedici anni è dunque una scelta dell'ordinamento educativo adottato, non un limite naturale allo sviluppo della magia. La Preparazione Standard mira a rendere riconoscibili le basi comuni prima che gli allievi affrontino la pratica con la bacchetta."
+        ]
+      },
+      "analysis": {
+        "heading": "Quale disuguaglianza affronta la riforma",
+        "paragraph": "La Preparazione Standard rende esplicito il sapere teorico atteso prima dell’ingresso. Per valutare la portata della riforma occorre distinguere un obiettivo comune dai mezzi per raggiungerlo. Due giovani possono studiare gli stessi temi e disporre di tempi, libri e sostegno molto diversi. La Petizione dei Precettori e l’ordinamento del 1778 aiutano a leggere due momenti del cambiamento: la discussione e la definizione del percorso."
+      }
     },
     {
       "year": 5,
@@ -661,7 +904,25 @@
       ],
       "question": "Conoscere il nome di un incantesimo prova che lo si sia già praticato?",
       "answer": "No. Nome, principio ed esecuzione sono livelli diversi. La Preparazione Standard qui descritta resta teorica.",
-      "source": "Programma, lezione 9; ordinamento scolastico Hawthorne adottato per il corso."
+      "source": "Programma, lezione 9; ordinamento scolastico Hawthorne adottato per il corso.",
+      "explanation": {
+        "heading": "La formazione prima di Hogwarts",
+        "paragraphs": [
+          "Fra gli undici e i quindici anni il percorso Hawthorne prevede studio teorico senza bacchetta e senza esecuzione volontaria di magia. La distinzione è sostanziale: comprendere la classificazione di un incantesimo, i suoi effetti descritti e il contesto storico in cui viene insegnato non significa averlo eseguito. Le manifestazioni involontarie non costituiscono esercitazioni.",
+          "L'ingresso a sedici anni segna l'avvio della pratica guidata a Hogwarts. La preparazione precedente permette agli insegnanti di partire da riferimenti comuni, pur riconoscendo le differenze nella qualità delle spiegazioni ricevute e nella comprensione individuale."
+        ]
+      },
+      "analysis": {
+        "heading": "Dalla conoscenza al riconoscimento delle competenze",
+        "paragraph": "Un allievo può spiegare lo scopo di una formula o riconoscere una descrizione errata dopo averla studiata sui libri. Queste capacità si possono valutare attraverso un confronto orale. La pratica guidata, che inizia con l’ingresso a Hogwarts a sedici anni, richiede invece di osservare un’esecuzione. Un episodio involontario va descritto separatamente perché avviene fuori da una scelta di esercitarsi."
+      },
+      "workshop": {
+        "case": "Tre annotazioni immaginarie riguardano un quattordicenne. Ha spiegato lo scopo di un incantesimo, ha corretto una definizione copiata male e, durante uno spavento, è avvenuta una manifestazione involontaria.",
+        "steps": [
+          "Indicare quali annotazioni documentano studio teorico e quale descrive un fenomeno involontario.",
+          "Precisare quale conclusione sull’esperienza pratica sarebbe eccessiva e collegare il caso alla soglia dei sedici anni."
+        ]
+      }
     },
     {
       "year": 5,
@@ -696,7 +957,18 @@
       ],
       "question": "L’esistenza del voto dimostra da sola che ogni cittadino possa partecipare nelle stesse condizioni?",
       "answer": "No. Servono informazioni sui requisiti, sulle procedure e sulla libertà della scelta. Non si deducono regole mancanti dal solo nome di una riforma.",
-      "source": "Programma, lezione 10."
+      "source": "Programma, lezione 10.",
+      "explanation": {
+        "heading": "Il mandato politico",
+        "paragraphs": [
+          "Il Decreto di Rappresentanza del 1819 collega la formazione del governo alla partecipazione dei cittadini. Il diritto di voto e l'elezione del Ministro sono aspetti distinti dalla capacità amministrativa: riguardano il modo in cui l'autorità riceve il mandato. Una comunità può giudicare diversamente una decisione anche quando riconosce la legittimità di chi la assume.",
+          "La partecipazione non si riduce alla scelta di un nome. Richiede la comprensione delle proposte, delle competenze e degli effetti delle decisioni. Il programma non precisa tutti i requisiti del voto: non si possono quindi dedurre condizioni elettorali non documentate."
+        ]
+      },
+      "analysis": {
+        "heading": "Leggere un mandato attraverso le fonti",
+        "paragraph": "Un programma elettorale informa sulle priorità dichiarate. Un verbale del voto documenta la scelta compiuta secondo una procedura. I registri successivi consentono di confrontare le proposte con alcune decisioni effettive. Per valutare la rappresentanza inaugurata dal Decreto del 1819, lo storico deve tenere insieme questi documenti e cercare nelle norme chi potesse partecipare e a quali condizioni."
+      }
     },
     {
       "year": 5,
@@ -731,7 +1003,25 @@
       ],
       "question": "Le dimissioni dimostrano necessariamente la commissione di un reato?",
       "answer": "No. La rinuncia alla carica e la colpevolezza giuridica sono affermazioni differenti, che richiedono prove differenti.",
-      "source": "Programma, lezione 10."
+      "source": "Programma, lezione 10.",
+      "explanation": {
+        "heading": "Il precedente di Lucien Barrow",
+        "paragraphs": [
+          "Nel 1824, cinque anni dopo il Decreto di Rappresentanza, il Ministro Lucien Barrow lasciò l'incarico mediante dimissioni. L'episodio mostra la differenza fra ottenere un mandato e conservarlo. La responsabilità politica comprende la fiducia nella capacità del governante e la valutazione delle decisioni; quella giuridica riguarda invece il rispetto delle disposizioni e gli eventuali illeciti accertati.",
+          "Le dimissioni non dimostrano, senza altre fonti, una colpa personale o una specifica causa. Il precedente permette di riflettere sulla continuità dell'istituzione anche quando cambia la persona che ne esercita l'autorità."
+        ]
+      },
+      "analysis": {
+        "heading": "Dal fatto delle dimissioni al giudizio politico",
+        "paragraph": "La data in cui una persona lascia la carica è il punto di partenza di una cronaca. Per ricostruirne le ragioni, una lettera di dimissioni potrebbe documentare la motivazione dichiarata, mentre dibattiti e corrispondenze potrebbero mostrare reazioni e pressioni. Si tratta di domande da rivolgere a eventuali fonti, senza attribuire a Barrow una causa assente dal programma."
+      },
+      "workshop": {
+        "case": "Un avviso di esercitazione riporta le dimissioni di Lucien Barrow nel 1824. Un commentatore immaginario sostiene che esse provino un illecito, senza presentare alcun atto a sostegno.",
+        "steps": [
+          "Redigere una notizia breve basata sul solo fatto attestato. Indicare quale parte del commento richiede prove.",
+          "Collegare la possibilità di chiedere conto delle decisioni al mandato e alla rappresentanza introdotta nel 1819."
+        ]
+      }
     },
     {
       "year": 6,
@@ -766,7 +1056,18 @@
       ],
       "question": "Un oggetto nuovo cambia subito allo stesso modo la vita di tutti?",
       "answer": "No. Diffusione, costo e condizioni d’uso determinano conseguenze differenti.",
-      "source": "Programma, lezione 11."
+      "source": "Programma, lezione 11.",
+      "explanation": {
+        "heading": "Metropolvere e infrastrutture",
+        "paragraphs": [
+          "La Metropolvere costituisce un esempio di progresso che non riguarda soltanto la scoperta di un mezzo, ma l'organizzazione di una rete. Collegamenti, manutenzione, regole di utilizzo e persone incaricate rendono possibile un servizio stabile. Il cambiamento delle distanze può agevolare gli scambi fra botteghe, gli spostamenti delle famiglie e l'intervento di un guaritore lontano.",
+          "L'infrastruttura crea nuove dipendenze: l'utilità di una rete richiede il funzionamento dei suoi collegamenti. La sua presenza non dimostra che ogni abitante possa usufruirne alle stesse condizioni. Per questo la storia delle invenzioni è anche storia dell'accesso ai servizi."
+        ]
+      },
+      "analysis": {
+        "heading": "Chi beneficia di una rete",
+        "paragraph": "La Metropolvere aiuta a distinguere l’invenzione dalla sua diffusione. Una rete può abbreviare un viaggio per chi abita presso un collegamento e lasciare invariata gran parte del tragitto a chi vive lontano. Per riconoscere il progresso in concreto, occorre confrontare tempi, costi e accesso prima e dopo il cambiamento, osservando gruppi e territori diversi."
+      }
     },
     {
       "year": 6,
@@ -801,7 +1102,25 @@
       ],
       "question": "Una produzione più ampia garantisce automaticamente maggiore affidabilità?",
       "answer": "No. Quantità, organizzazione e controllo sono variabili distinte. L’affidabilità richiede riscontri.",
-      "source": "Programma, lezione 11."
+      "source": "Programma, lezione 11.",
+      "explanation": {
+        "heading": "Produzione organizzata e certificazione",
+        "paragraphs": [
+          "La Blackthorn Manufacturing Company è richiamata nel programma come esempio della crescente complessità delle imprese magiche. La produzione in più esemplari richiede l'organizzazione del lavoro, la disponibilità dei materiali, la distribuzione e il controllo della qualità. Diversamente dalla bottega che conosce direttamente il cliente, un'impresa può vendere strumenti a utilizzatori lontani.",
+          "La certificazione degli artefatti risponde al problema dell'affidabilità di ciò che viene distribuito. Una produzione più ampia può rendere accessibili nuovi strumenti, ma anche estendere le conseguenze di un difetto. La crisi dei Calderoni del 1871 riprenderà questo problema."
+        ]
+      },
+      "analysis": {
+        "heading": "Seguire il percorso di un artefatto",
+        "paragraph": "Nella produzione organizzata lo stesso modello può raggiungere compratori che non hanno mai incontrato chi lo ha realizzato. Registri di vendita e controlli riconoscibili permettono di risalire a un insieme di prodotti e distribuire le responsabilità. La Blackthorn Manufacturing Company offre il contesto storico per discutere questo cambiamento. La certificazione acquista valore quando si può capire che cosa è stato controllato."
+      },
+      "workshop": {
+        "case": "Un laboratorio immaginario vende direttamente dieci strumenti. Una fabbrica ne distribuisce molti di più attraverso rivenditori. Entrambi ricevono una segnalazione sul medesimo tipo di difetto.",
+        "steps": [
+          "Indicare quali registri servirebbero per rintracciare gli strumenti nei due modelli.",
+          "Spiegare quale controllo aiuterebbe a distinguere un problema isolato da uno diffuso e chi dovrebbe comunicarne l’esito ai compratori."
+        ]
+      }
     },
     {
       "year": 6,
@@ -836,7 +1155,18 @@
       ],
       "question": "Un’intenzione positiva dimostra che ogni mezzo impiegato sia giustificato?",
       "answer": "No. Obiettivo, metodo, rischi e responsabilità devono essere valutati distintamente.",
-      "source": "Programma, lezione 12."
+      "source": "Programma, lezione 12.",
+      "explanation": {
+        "heading": "La responsabilità dello studioso",
+        "paragraphs": [
+          "La Carta della Ricerca Responsabile del 1863 si inserisce nella crescita della ricerca magica ottocentesca. La responsabilità non riguarda soltanto l'esito finale di un esperimento: comprende i metodi impiegati, la qualità delle osservazioni e le conseguenze prevedibili. La possibilità di un beneficio non rende superflua la valutazione dei rischi.",
+          "Documentare le condizioni di una ricerca consente ad altri studiosi di esaminare le conclusioni e di riconoscere risultati incerti o discordanti. È importante distinguere questi principi, ricavati dal significato della Carta, dal testo preciso dei suoi articoli, non riportato nel programma."
+        ]
+      },
+      "analysis": {
+        "heading": "Come si rende verificabile una ricerca",
+        "paragraph": "Un resoconto con la sola conclusione lascia il lettore senza criteri per controllarla. Condizioni di prova, modifiche del procedimento e risultati contrari permettono ad altri studiosi di valutare il ragionamento. La Carta del 1863 dà un contesto storico a queste domande. Lo stesso criterio aiuta a valutare separatamente il beneficio atteso, i rischi prevedibili e la qualità delle prove."
+      }
     },
     {
       "year": 6,
@@ -871,7 +1201,25 @@
       ],
       "question": "Un buon esempio didattico diventa automaticamente una fonte sul caso storico?",
       "answer": "No. Aiuta a ragionare, ma non aggiunge fatti all’avvenimento. Occorre mantenere riconoscibile la sua natura immaginaria.",
-      "source": "Programma, lezione 12."
+      "source": "Programma, lezione 12.",
+      "explanation": {
+        "heading": "Due crisi del nostro secolo",
+        "paragraphs": [
+          "Nel 1871 la crisi dei Calderoni mise in evidenza il rapporto fra affidabilità degli strumenti, produzione organizzata e sicurezza. Nel 1885 il Caso Greywick richiamò invece la questione dei limiti della ricerca e dei possibili rischi connessi a una scoperta. I due riferimenti appartengono allo stesso problema generale della responsabilità, ma non descrivono necessariamente lo stesso tipo di controversia.",
+          "Nel 1890 il Caso Greywick è ancora un riferimento recente. Non sono riportati nel programma particolari tecnici sufficienti per attribuire responsabilità individuali o stabilire un esito giudiziario; tali elementi non devono essere ricavati da semplici supposizioni."
+        ]
+      },
+      "analysis": {
+        "heading": "I documenti necessari per discutere una crisi",
+        "paragraph": "Per una crisi produttiva occorre ricostruire le segnalazioni, la provenienza degli strumenti e i controlli disponibili al momento. Per una controversia di ricerca servono anche il progetto, le condizioni della prova e la valutazione dei rischi. Questa differenza aiuta a porre domande precise sui Calderoni e su Greywick, rispettando i limiti delle informazioni conservate."
+      },
+      "workshop": {
+        "case": "In un caso immaginario, una bottega riceve due segnalazioni su recipienti dello stesso modello. Un ricercatore sostiene che il difetto dipenda da un nuovo procedimento, citando una sola prova.",
+        "steps": [
+          "Elencare le osservazioni e l’ipotesi. Indicare quali documenti servono per distinguere un difetto comune da due casi isolati.",
+          "Collegare un riscontro alla crisi dei Calderoni e una domanda sulle prove al Caso Greywick, mantenendo distinti l’esercizio e gli eventi del programma."
+        ]
+      }
     },
     {
       "year": 7,
@@ -906,7 +1254,18 @@
       ],
       "question": "Una fonte interessata deve essere sempre scartata?",
       "answer": "No. Il suo interesse va riconosciuto e confrontato con il contenuto e con altri riscontri. Non rende automaticamente falsa ogni informazione.",
-      "source": "Programma, lezione 13."
+      "source": "Programma, lezione 13.",
+      "explanation": {
+        "heading": "La costruzione dell'archivio",
+        "paragraphs": [
+          "Un registro amministrativo nasce per documentare un determinato compito, una lettera privata per comunicare con un destinatario e una cronaca per raccontare fatti a un pubblico. Le differenze di scopo spiegano perché fonti autentiche possano offrire immagini parziali o discordanti. Il luogo in cui un documento è conservato non garantisce da solo la correttezza di ogni affermazione.",
+          "Lo storico confronta provenienza, data, destinatario e possibilità di osservazione. L'assenza di una notizia non dimostra automaticamente che essa sia stata censurata: può dipendere dalla funzione del documento, dalla perdita di altri materiali o dall'accesso limitato all'archivio."
+        ]
+      },
+      "analysis": {
+        "heading": "Leggere anche ciò che l’archivio seleziona",
+        "paragraph": "Un archivio conserva meglio le attività che prevedono una registrazione sistematica. Un ordine può comparire nel registro dell’ufficio, mentre le conseguenze per una famiglia possono emergere da una lettera privata sopravvissuta per caso. Confrontare fonti nate per scopi diversi permette di riconoscere i limiti della documentazione e di scegliere dove cercare una voce ancora assente."
+      }
     },
     {
       "year": 7,
@@ -941,7 +1300,25 @@
       ],
       "question": "L’autenticità convenzionale della provenienza rende infallibile il contenuto?",
       "answer": "No. Anche nell’esercizio, provenienza e attendibilità delle singole affermazioni devono essere distinte.",
-      "source": "Programma, lezione 13, fascicolo didattico; riassunti rielaborati."
+      "source": "Programma, lezione 13, fascicolo didattico; riassunti rielaborati.",
+      "explanation": {
+        "heading": "Il confronto dei due fascicoli",
+        "paragraphs": [
+          "Nel fascicolo immaginario del 1732 il registro scolastico descrive lezioni generalmente regolari, mentre una lettera segnala corridoi chiusi. I documenti possono essere compatibili, poiché riguardano aspetti diversi della vita del castello. Nel fascicolo immaginario del 1874 l'articolo, la comunicazione dell'ufficio e la testimonianza privata mostrano invece differenti prospettive su una proposta riguardante le botteghe.",
+          "L'esercizio consiste nel formulare conclusioni proporzionate: una proposta in esame non è una legge approvata; una chiusura locale non è la sospensione dell'intera scuola. I fascicoli sono esempi didattici, non avvenimenti aggiuntivi della cronologia."
+        ]
+      },
+      "analysis": {
+        "heading": "Prima di dichiarare una contraddizione",
+        "paragraph": "Confrontate il luogo, il momento e l’estensione delle affermazioni. Un documento descrive talvolta l’intera scuola e un altro un solo corridoio. Nel fascicolo sulle botteghe occorre distinguere ciò che si propone, ciò che un ufficio sta valutando e ciò che alcuni temono. Una decisione richiede una fonte che ne attesti l’adozione."
+      },
+      "workshop": {
+        "case": "Nei fascicoli immaginari del libro, il registro del 1732 descrive lezioni regolari e una lettera parla di corridoi chiusi. Nel 1874 un articolo riferisce opposizioni e un ufficio comunica che la proposta è ancora allo studio.",
+        "steps": [
+          "Per il 1732, scrivere una ricostruzione compatibile con entrambi i documenti e una domanda sulla chiusura.",
+          "Per il 1874, distinguere opinioni e stato della proposta. Indicare quale documento dimostrerebbe che fu approvata."
+        ]
+      }
     },
     {
       "year": 7,
@@ -976,7 +1353,18 @@
       ],
       "question": "Una spiegazione non dimostrata deve essere considerata subito falsa?",
       "answer": "No. Può rimanere aperta alla ricerca. Questo non autorizza a presentarla come conoscenza dimostrata.",
-      "source": "Programma, lezione 14."
+      "source": "Programma, lezione 14.",
+      "explanation": {
+        "heading": "L'ipotesi e le sue difficoltà",
+        "paragraphs": [
+          "Nato nel 1841, Alaric Wren confrontò descrizioni di incantesimi appartenenti a epoche diverse. Nel 1883 suggerì che la magia potesse subire mutamenti molto lenti. Per sostenere una simile ipotesi occorrerebbe distinguere un cambiamento dell'effetto magico da differenze di linguaggio, errori dei copisti, interpretazioni e circostanze non ricostruibili delle osservazioni.",
+          "La ricezione accademica comprendeva interesse e obiezioni sulla sufficienza delle prove. Il quesito posto da Wren non era una formula nuova da insegnare né una legge già dimostrata. Il suo significato storico riguarda il dibattito aperto dalla proposta e la difficoltà della verifica."
+        ]
+      },
+      "analysis": {
+        "heading": "Quali prove distinguerebbero due ipotesi",
+        "paragraph": "Se due descrizioni della stessa formula divergono, bisogna prima verificare che la più recente sia indipendente dalla più antica e che i due autori descrivano condizioni confrontabili. Una serie coerente di testimonianze indipendenti darebbe più peso alla domanda di Wren. Una sola variante di copiatura fornirebbe invece una spiegazione sufficiente per quella specifica divergenza."
+      }
     },
     {
       "year": 7,
@@ -1011,7 +1399,25 @@
       ],
       "question": "La teoria controversa e la scomparsa dimostrano che Wren fu fatto tacere?",
       "answer": "No. Il collegamento causale richiederebbe prove ulteriori. I fatti disponibili consentono una cronologia prudente, non una soluzione della scomparsa.",
-      "source": "Programma, lezione 14; orizzonte del volume: 1890."
+      "source": "Programma, lezione 14; orizzonte del volume: 1890.",
+      "explanation": {
+        "heading": "Le date e i limiti dell'indagine",
+        "paragraphs": [
+          "Il 14 novembre 1887 Wren lasciò il proprio studio nel tardo pomeriggio; a quella data risale l'ultima presenza confermata. Il 3 dicembre, dopo quasi tre settimane di assenza, venne aperto formalmente il caso. Le autorità acquisirono parte della documentazione, ma il programma non ne stabilisce il contenuto né l'importanza per la scomparsa.",
+          "Nel 1890 possiamo ricostruire l'attività di Wren, l'ipotesi del 1883 e la cronologia dell'indagine. Non possiamo invece dedurre che la controversia sia stata la causa della scomparsa. Una conclusione aperta è una ricostruzione storica corretta quando le testimonianze disponibili non consentono di andare oltre."
+        ]
+      },
+      "analysis": {
+        "heading": "Scrivere una relazione su un caso aperto",
+        "paragraph": "La cronologia del Caso Wren consente di fissare alcuni passaggi, mentre la spiegazione della scomparsa richiederebbe un collegamento documentato fra indizi. In una relazione indicate che cosa viene dal programma e quali informazioni sarebbero necessarie per discutere una causa. Questo rende la ricostruzione aggiornabile quando emerge una testimonianza verificabile."
+      },
+      "workshop": {
+        "case": "Una scheda di esercitazione riporta l’ultima presenza confermata e l’apertura formale del caso. Una nota immaginaria e senza firma attribuisce la scomparsa alle polemiche sull’ipotesi del 1883.",
+        "steps": [
+          "Redigere un resoconto con le due date del 1887. Attribuire al programma i fatti accertati e alla nota la sola supposizione che contiene.",
+          "Indicare quale fonte sarebbe utile consultare e quale domanda le porreste. Chiudere la relazione allo stato delle informazioni del 1890."
+        ]
+      }
     }
   ]
 }
