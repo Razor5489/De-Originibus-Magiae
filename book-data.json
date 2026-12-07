@@ -43,7 +43,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-I.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-I.svg?v=20261207-engraved-b",
       "text": "DE ORIGINIBUS MAGIAE\nTAVOLA I\nCustodire le testimonianze",
       "title": "Tavola I · Custodire le testimonianze",
       "folio": "Tav. I",
@@ -149,7 +149,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-II.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-II.svg?v=20261207-engraved-b",
       "text": "DE ORIGINIBUS MAGIAE\nTAVOLA II\nRacconti e memoria",
       "title": "Tavola II · Racconti e memoria",
       "folio": "Tav. II",
@@ -255,7 +255,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-III.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-III.svg?v=20261207-engraved-b",
       "text": "DE ORIGINIBUS MAGIAE\nTAVOLA III\nTestimonianze e segretezza",
       "title": "Tavola III · Testimonianze e segretezza",
       "folio": "Tav. III",
@@ -361,7 +361,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-IV.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-IV.svg?v=20261207-engraved-b",
       "text": "DE ORIGINIBUS MAGIAE\nTAVOLA IV\nArchivi e istituzioni",
       "title": "Tavola IV · Archivi e istituzioni",
       "folio": "Tav. IV",
@@ -467,7 +467,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-V.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-V.svg?v=20261207-engraved-b",
       "text": "DE ORIGINIBUS MAGIAE\nTAVOLA V\nIstruzione e cittadinanza",
       "title": "Tavola V · Istruzione e cittadinanza",
       "folio": "Tav. V",
@@ -573,7 +573,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-VI.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-VI.svg?v=20261207-engraved-b",
       "text": "DE ORIGINIBUS MAGIAE\nTAVOLA VI\nBotteghe e lavoro",
       "title": "Tavola VI · Botteghe e lavoro",
       "folio": "Tav. VI",
@@ -679,7 +679,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-VII.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-VII.svg?v=20261207-engraved-b",
       "text": "DE ORIGINIBUS MAGIAE\nTAVOLA VII\nIl confronto delle fonti",
       "title": "Tavola VII · Il confronto delle fonti",
       "folio": "Tav. VII",
@@ -1088,5 +1088,7 @@
     ]
   ],
   "illustration_edition": "2026-12-07",
-  "illustration_count": 7
+  "illustration_count": 7,
+  "illustration_style": "Incisione a inchiostro bruno su pergamena · variante B",
+  "paper_color": "#f2e6c6"
 }
