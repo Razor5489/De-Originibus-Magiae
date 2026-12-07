@@ -1,0 +1,41 @@
+{
+  "volume": "De Originibus Magiae",
+  "tavole": 7,
+  "pagine_precedenti": 110,
+  "pagine_illustrate": 117,
+  "pagine_originali_integralmente_conservate": true,
+  "note_erbologia_verbatim": null,
+  "numerazione_stampata_originale_conservata": true,
+  "capitoli_e_segnalibri_ricalcolati": true,
+  "tavole_originali_in_stile_1890": true,
+  "assets": [
+    {
+      "anno": 1,
+      "didascalia": "Custodire le testimonianze"
+    },
+    {
+      "anno": 2,
+      "didascalia": "Racconti e memoria"
+    },
+    {
+      "anno": 3,
+      "didascalia": "Testimonianze e segretezza"
+    },
+    {
+      "anno": 4,
+      "didascalia": "Archivi e istituzioni"
+    },
+    {
+      "anno": 5,
+      "didascalia": "Istruzione e cittadinanza"
+    },
+    {
+      "anno": 6,
+      "didascalia": "Botteghe e lavoro"
+    },
+    {
+      "anno": 7,
+      "didascalia": "Il confronto delle fonti"
+    }
+  ]
+}
