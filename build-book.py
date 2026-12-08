@@ -110,32 +110,32 @@ def update_lessons():
 
     p = Leaf('Praefatio', 'Il passato e le sue domande', 'Prefazione di Theobald Ainsworth')
     p.paragraph('Il passato custodisce le decisioni di persone che ignoravano il seguito degli avvenimenti. Studiare le origini di Hogwarts, la Segretezza o la nascita del Ministero significa capire quali problemi quelle persone riconobbero e quali mezzi ebbero per affrontarli.')
-    p.paragraph('Il volume accompagna sette annualità. Ogni settimana si apre con una lezione di teoria e prosegue con una lezione di applicazione storica. Le quattro lezioni di ciascun anno si distribuiscono su due settimane.')
+    p.paragraph('Il volume accompagna sette annualità. Ogni semestre si apre con una lezione di teoria e prosegue con una lezione di applicazione storica. Le quattro lezioni di ciascun anno si distribuiscono su due semestri.')
     p.heading('Dalla spiegazione alla prova documentale')
     p.paragraph('Nella prima lezione si ricostruiscono fatti, cause e concetti. Nella seconda il docente introduce il nuovo argomento e guida la classe nel confronto tra testimonianze, registri e casi di studio. Gli esempi dichiarati immaginari servono a esercitare il metodo.')
     p.box('L’orizzonte del volume', 'Hogwarts, anno 1890. Le vicende recenti restano aperte quando le fonti lasciano domande senza risposta.')
     p.paragraph('Theobald Ainsworth', 13, GREEN, True)
     stage(chapters['Prefazione'], p)
 
-    p = Leaf('Cursus Septem Annorum','Il percorso delle due settimane','Quattro incontri · Teoria e applicazione storica')
-    p.heading('Settimana I')
-    p.paragraph('La lezione 1 introduce il tema e ne chiarisce il contesto. La lezione 2 sviluppa il tema attraverso un caso guidato e mette alla prova le nozioni della settimana.')
-    p.heading('Settimana II')
+    p = Leaf('Cursus Septem Annorum','Il percorso dei due semestri','Quattro incontri · Teoria e applicazione storica')
+    p.heading('Semestre 1 (Settimana 1)')
+    p.paragraph('La lezione 1 introduce il tema e ne chiarisce il contesto. La lezione 2 sviluppa il tema attraverso un caso guidato e mette alla prova le nozioni del semestre.')
+    p.heading('Semestre 2 (Settimana 2)')
     p.paragraph('La lezione 3 introduce il secondo nucleo teorico. La lezione 4 applica il metodo a un altro caso e collega i risultati all’intera annualità.')
     p.box('Una lezione di quindici minuti', 'Teoria: 2 minuti di apertura, 8 di spiegazione, 3 di confronto e 2 di ripasso. Applicazione: 3 minuti di richiamo, 8 di esercizio sulle fonti e 4 di restituzione.')
     p.heading('Tre pagine per ogni incontro')
     p.paragraph('La spiegazione presenta il quadro storico. L’approfondimento sviluppa il ragionamento e fissa le nozioni. La scheda per l’aula propone il confronto o l’esercizio e una domanda finale.')
-    stage(chapters['Il percorso delle due settimane'], p)
+    stage(chapters['Il percorso dei due semestri'], p)
 
     for year, annual in enumerate(DATA['years'], 1):
         roman = ROMAN[year-1]
         lessons = [lesson for lesson in DATA['lessons'] if lesson['year'] == year]
-        p = Leaf(f'Anno {roman}', 'Il programma dell’anno', 'Due settimane · Quattro lezioni')
+        p = Leaf(f'Anno {roman}', 'Il programma dell’anno', 'Due semestri · Quattro lezioni')
         for lesson in lessons:
             meeting = lesson['meeting']
             phase = 'Applicazione' if meeting % 2 == 0 else 'Teoria'
             if phase == 'Teoria':
-                p.heading('Settimana '+ROMAN[lesson['week']-1])
+                p.heading('Semestre '+str(lesson['week']))
             position = chapters[f"{roman}.{meeting} · {lesson['title']}"]
             p.row(f"{meeting} · {phase} · {lesson['title']}", edition['pages'][position]['folio'])
             p.paragraph(lesson['subtitle'], 10, MUTED, True, 15)
@@ -152,8 +152,8 @@ def update_lessons():
             position = chapters[f'{roman}.{meeting} · {title}']
             workshop = lesson.get('workshop')
             phase = 'Applicazione' if workshop else 'Teoria'
-            week = ROMAN[lesson['week']-1]
-            section = f'Anno {roman} · Settimana {week} · {phase}'
+            week = lesson['week']
+            section = f'Anno {roman} · Semestre {week} · {phase}'
             p = Leaf(section, title, lesson['subtitle'])
             p.parts.insert(3, text(52, 72, f'LECTIO {meeting} · {phase.upper()}', 8, GOLD))
             for paragraph in lesson['theory']:
@@ -189,7 +189,7 @@ def update_lessons():
             p.heading('Risposta ragionata')
             p.paragraph(lesson['answer'], 11, leading=16)
             if meeting == 4:
-                p.paragraph('Concluso il ciclo di due settimane.', 9, GOLD)
+                p.paragraph('Concluso il ciclo di due semestri.', 9, GOLD)
             stage(position+2, p, title+' · '+heading)
 
     for path, artwork in updates.items():
@@ -207,7 +207,7 @@ if '--legacy' not in sys.argv:
 cover();CHAPTERS.append(dict(title='Copertina',page=1))
 p=Leaf('Praefatio','Il passato e le sue domande','Prefazione di Theobald Ainsworth')
 p.paragraph('Il passato non è soltanto un insieme di date. È la storia di persone che agirono senza conoscere il seguito degli avvenimenti, di comunità che costruirono accordi e di istituzioni che cambiarono insieme ai problemi affrontati.')
-p.paragraph('Questo libro accompagna sette annualità. Per ciascuna, due settimane comprendono quattro lezioni: due nella prima e due nella seconda. Ogni incontro unisce una spiegazione, alcune nozioni centrali e un lavoro di confronto da svolgere in aula.')
+p.paragraph('Questo libro accompagna sette annualità. Per ciascuna, due semestri comprendono quattro lezioni: due nel primo e due nel secondo. Ogni incontro unisce una spiegazione, alcune nozioni centrali e un lavoro di confronto da svolgere in aula.')
 p.heading('Due domande inseparabili')
 p.paragraph('Che cosa è accaduto? Su quali testimonianze possiamo sostenerlo? La prima domanda costruisce una ricostruzione; la seconda permette di valutarla. Una risposta prudente non è una risposta debole quando rende visibili i propri limiti.')
 p.box('L’orizzonte del volume','Hogwarts, anno 1890. Gli avvenimenti successivi non fanno parte di queste pagine. Le vicende recenti restano aperte quando le fonti non permettono una conclusione.')
@@ -215,13 +215,13 @@ p.paragraph('Conservate le domande insieme agli appunti. Una buona lezione non r
 p.paragraph('Theobald Ainsworth',13,GREEN,True)
 add(p,'Prefazione')
 p=Leaf('Tabula Materiarum','Indice del volume','Sette annualità · Ventotto lezioni');add(p,'Indice del volume');SECTIONS.append(['Indice',2])
-p=Leaf('Cursus Septem Annorum','Il percorso delle due settimane','Quattro incontri prima del passaggio all’anno successivo')
-p.heading('Settimana I');p.paragraph('Lezione 1: introdurre il tema e riconoscere il problema storico. Lezione 2: sviluppare il confronto attraverso un caso o una prospettiva differente.')
-p.heading('Settimana II');p.paragraph('Lezione 3: collegare gli argomenti a documenti, istituzioni e nozioni. Lezione 4: applicare il metodo e raccogliere il ripasso dell’annualità.')
+p=Leaf('Cursus Septem Annorum','Il percorso dei due semestri','Quattro incontri prima del passaggio all’anno successivo')
+p.heading('Semestre 1 (Settimana 1)');p.paragraph('Lezione 1: introdurre il tema e riconoscere il problema storico. Lezione 2: sviluppare il confronto attraverso un caso o una prospettiva differente.')
+p.heading('Semestre 2 (Settimana 2)');p.paragraph('Lezione 3: collegare gli argomenti a documenti, istituzioni e nozioni. Lezione 4: applicare il metodo e raccogliere il ripasso dell’annualità.')
 p.box('Una lezione di quindici minuti','2 minuti: domanda iniziale. 5: spiegazione e nozioni. 5: confronto o attività. 3: domanda conclusiva e motivazione della risposta.')
 p.heading('Tre pagine, un solo incontro');p.paragraph('La pagina di spiegazione, quella delle nozioni e la scheda per l’aula appartengono alla stessa lezione. Il numero delle pagine non aggiunge incontri al calendario.')
 p.paragraph('Gli appunti permettono di riprendere i temi delle lezioni. Recuperi e verifiche seguono le disposizioni della scuola.',11)
-add(p,'Il percorso delle due settimane')
+add(p,'Il percorso dei due semestri')
 p=Leaf('Methodus','Come si legge una fonte','Il metodo che accompagna tutte le annualità')
 for h,t in [('Identificare','Chi ha prodotto la testimonianza, quando e per quale destinatario? Un’informazione sulla provenienza aiuta a comprendere il punto di vista.'),('Descrivere','Che cosa afferma davvero il testo o che cosa mostra il reperto? Prima dell’interpretazione, distinguere gli elementi osservabili.'),('Confrontare','Quali altre fonti offrono riscontri? Due testi dipendenti dalla stessa notizia non sono necessariamente due conferme autonome.'),('Concludere con misura','Separare ciò che è sostenuto dalle prove, ciò che rimane un’ipotesi e ciò che non sappiamo. Un limite dichiarato rende controllabile il ragionamento.')]:p.heading(h);p.paragraph(t,11.5,leading=17)
 p.box('Autentico non significa infallibile','Un documento può essere realmente opera del suo autore e contenere errori, opinioni o informazioni incomplete.')
@@ -233,12 +233,12 @@ for yi,y in enumerate(DATA['years']):
     p=Leaf('Anno '+ROMAN[yi],y['name'],'Annus '+['Primus','Secundus','Tertius','Quartus','Quintus','Sextus','Septimus'][yi],kind='divider')
     p.y+=36;p.parts.append(text(297.5,p.y,ROMAN[yi],100,GREEN,anchor='middle'));p.y+=60
     p.paragraph(y['goal'],16,GREEN,True,24)
-    p.box('L’annualità','Due settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.')
+    p.box('L’annualità','Due semestri. Due lezioni per semestre. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.')
     add(p,'Anno '+ROMAN[yi]+' · '+y['name']);SECTIONS.append([ROMAN[yi],len(PAGES)-1])
     ANNUAL.append((len(PAGES),year))
-    add(Leaf('Anno '+ROMAN[yi],'Il programma dell’anno','Due settimane · Quattro lezioni'))
+    add(Leaf('Anno '+ROMAN[yi],'Il programma dell’anno','Due semestri · Quattro lezioni'))
     for l in annual:
-        section=f"Anno {ROMAN[yi]} · Settimana {ROMAN[l['week']-1]}"
+        section=f"Anno {ROMAN[yi]} · Semestre {l['week']}"
         LESSON_POS[(year,l['meeting'])]=len(PAGES)+1
         p=Leaf(section,l['title'],l['subtitle'])
         p.parts.insert(3,text(52,72,f"LECTIO {l['meeting']} · SPIEGAZIONE",8,GOLD))
@@ -255,7 +255,7 @@ for yi,y in enumerate(DATA['years']):
         for i,step in enumerate(l['steps']):p.paragraph(f'{i+1}. '+step,11.5,leading=17)
         p.heading('Domanda di ripasso');p.paragraph(l['question'],11.5,leading=17)
         p.heading('Risposta ragionata');p.paragraph(l['answer'],11,leading=16)
-        if l['meeting']==4:p.paragraph('Concluso il ciclo di due settimane. '+('Si prosegue con l’anno '+ROMAN[year]+'.' if year<7 else 'Il percorso dei sette anni è concluso.'),9,GOLD)
+        if l['meeting']==4:p.paragraph('Concluso il ciclo di due semestri. '+('Si prosegue con l’anno '+ROMAN[year]+'.' if year<7 else 'Il percorso dei sette anni è concluso.'),9,GOLD)
         add(p);PAGES[-1]['title']=l['title']+' · Attività e ripasso'
 
 TIMELINE=[('382','Patto di Caer Daran: obblighi comuni.'),('417','Tavole di Morcant: conservazione scritta.'),('463–474','Contesa dei Sette Pozzi.'),('Intorno al 990','Fondazione di Hogwarts.'),('1692','Statuto Internazionale di Segretezza.'),('1708','Concordato di Westminster Magico: Ministero britannico.'),('1752','Carta della Libertà della Bacchetta.'),('1778','Riforma Hawthorne.'),('1819','Decreto di Rappresentanza.'),('1824','Dimissioni di Lucien Barrow.'),('1841','Nascita di Alaric Wren.'),('1863','Carta della Ricerca Responsabile.'),('1871','Crisi dei Calderoni.'),('1883','Wren propone l’ipotesi del lento mutamento della magia.'),('1885','Caso Greywick.'),('14 novembre 1887','Ultima presenza confermata di Wren.'),('3 dicembre 1887','Apertura formale del Caso Wren.'),('1890','Orizzonte presente del volume: il caso resta irrisolto.')]
@@ -276,7 +276,7 @@ p.heading('Documenti per imparare');p.paragraph('I fascicoli del 1732 e del 1874
 p.paragraph('Edizione di Theobald Ainsworth · Hogwarts · 1890',10,GOLD)
 add(p,'I materiali del volume');SECTIONS.append(['Fonti',len(PAGES)-1])
 p=Leaf('Finis','Ricordare è un inizio.','Comprendere è il compito.')
-p.y=370;p.paragraph('Sette annualità. Quattordici settimane. Ventotto lezioni per collegare origini, istituzioni e responsabilità della memoria.',19,GREEN,True,29)
+p.y=370;p.paragraph('Sette annualità. Quattordici semestri. Ventotto lezioni per collegare origini, istituzioni e responsabilità della memoria.',19,GREEN,True,29)
 p.y+=42;p.paragraph('Theobald Ainsworth',15,GREEN);p.paragraph('Hogwarts · MDCCCXC',10,GOLD);add(p,'Finis')
 name=f'page-{len(PAGES)+1:02}.svg';body='<rect width="595" height="842" fill="#17293f"/>'
 for i in range(38):
@@ -288,16 +288,16 @@ def replace_leaf(index,p):
     (OUT/f'page-{index+1:02}.svg').write_text(p.finish(f'{index+1:02}'))
     PAGES[index]['text']=BOOK_TITLE+'\n'+'\n'.join(p.plain)
 for index,year in ANNUAL:
-    p=Leaf('Anno '+ROMAN[year-1],'Il programma dell’anno','Due settimane · Quattro lezioni')
+    p=Leaf('Anno '+ROMAN[year-1],'Il programma dell’anno','Due semestri · Quattro lezioni')
     for l in [l for l in DATA['lessons'] if l['year']==year]:
-        if l['meeting'] in [1,3]:p.heading('Settimana '+ROMAN[l['week']-1])
+        if l['meeting'] in [1,3]:p.heading('Semestre '+str(l['week']))
         p.row(f"Lezione {l['meeting']} · {l['title']}",str(LESSON_POS[(year,l['meeting'])]))
         p.paragraph(l['subtitle'],10,MUTED,True,15)
     p.box('Traguardo',DATA['years'][year-1]['goal']);p.paragraph('Le tre pagine di ciascun incontro formano un solo percorso: spiegazione, nozioni e confronto in aula.',11)
     replace_leaf(index,p)
 chapter_pages={c['title']:c['page'] for c in CHAPTERS}
 p=Leaf('Tabula Materiarum','Indice del volume','Sette annualità · Ventotto lezioni')
-for title in ['Prefazione','Il percorso delle due settimane','Il metodo dello storico']+['Anno '+ROMAN[i]+' · '+y['name'] for i,y in enumerate(DATA['years'])]+['Cronologia · I','Cronologia · II','Lessico essenziale','I materiali del volume','Finis']:p.row(title,str(chapter_pages[title]))
+for title in ['Prefazione','Il percorso dei due semestri','Il metodo dello storico']+['Anno '+ROMAN[i]+' · '+y['name'] for i,y in enumerate(DATA['years'])]+['Cronologia · I','Cronologia · II','Lessico essenziale','I materiali del volume','Finis']:p.row(title,str(chapter_pages[title]))
 p.paragraph('L’indice ricercabile permette di trovare una singola lezione, un nome o una data. Le linguette laterali aprono le annualità e le tavole finali.',10,MUTED)
 replace_leaf(2,p)
 assert len(PAGES)==110,len(PAGES)

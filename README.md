@@ -2,9 +2,9 @@
 
 Libro scolastico di **Storia della Magia**, autore fittizio **Theobald Ainsworth**, per Hogwarts nell’ambientazione 1890.
 
-117 pagine A4 sfogliabili, nello stile della collana Ars Potium / Ars Incantationum. Sette annualità, ciascuna con due lezioni a settimana per due settimane: **28 incontri** complessivi.
+117 pagine A4 sfogliabili, nello stile della collana Ars Potium / Ars Incantationum. Sette annualità, ciascuna con due lezioni per semestre, per due semestri: **28 incontri** complessivi.
 
-Ogni settimana apre con una lezione di teoria e prosegue con una lezione di applicazione storica. Ogni incontro comprende tre pagine: spiegazione, approfondimento con nozioni centrali e scheda per l’aula. Le attività di applicazione usano casi guidati che distinguono fonti, interpretazioni e ipotesi. Sono incluse sette tavole illustrate, la cronologia, il lessico e la nota sulle fonti.
+Ogni semestre apre con una lezione di teoria e prosegue con una lezione di applicazione storica. Ogni incontro comprende tre pagine: spiegazione, approfondimento con nozioni centrali e scheda per l’aula. Le attività di applicazione usano casi guidati che distinguono fonti, interpretazioni e ipotesi. Sono incluse sette tavole illustrate, la cronologia, il lessico e la nota sulle fonti.
 
 ## Programma
 
@@ -38,3 +38,5 @@ Gli esercizi documentali del 1732 e del 1874 sono esplicitamente immaginari e no
 Per aggiornare le lezioni, eseguire `python3 build-book.py` con `reportlab` installato. La consultazione non richiede dipendenze o compilazione: GitHub Pages può pubblicare la cartella principale del ramo `main`.
 
 Creato per NightFall da Razor. Progetto amatoriale non ufficiale.
+
+Il Semestre 1 (Settimana 1) comprende le lezioni 1 e 2. Il Semestre 2 (Settimana 2) comprende le lezioni 3 e 4.
